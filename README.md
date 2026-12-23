@@ -27,7 +27,7 @@ and continuous professional development.
 
 | Project | Status |
 | --- | --- |
-| Network Infrastructure Lab | In Progress |
+| [Network Infrastructure Lab](https://github.com/coreybeingcorey-oss/enterprise-network-infrastructure-lab) | In Progress |
 | Splunk Security Monitoring Lab | Planned |
 | SOC Defensive Security Lab | Planned |
 | Governance, Risk and Compliance | Planned |
