@@ -60,6 +60,14 @@ caused by missing default gateways.
 - ITIL 4 Foundation
 - LPI Linux Essentials
 
+## Certification Roadmap
+
+| Certification                                    | Status             |
+| ------------------------------------------------ | ------------------ |
+| Cisco Certified Network Associate (CCNA)         | In Progress        |
+| Certified Associate in Project Management (CAPM) | Planned — WGU E015 |
+| Scrum Alliance Certified Agile Leader 1 (CAL 1)  | Planned — WGU E017 |
+
 ## Education & Professional Development
 
 - Master of Science in Information Technology — Western Governors University (In Progress)
