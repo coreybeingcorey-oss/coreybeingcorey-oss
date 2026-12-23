@@ -27,7 +27,7 @@ and continuous professional development.
 
 | Project | Status |
 | --- | --- |
-| Network Infrastructure Lab | Planned |
+| Network Infrastructure Lab | In Progress |
 | Splunk Security Monitoring Lab | Planned |
 | SOC Defensive Security Lab | Planned |
 | Governance, Risk and Compliance | Planned |
@@ -37,6 +37,10 @@ and continuous professional development.
 | Linux Administration Lab | Planned |
 | IT Project Management | Planned |
 
+In the Network Infrastructure Lab, I used Cisco Packet Tracer to configure
+endpoints, test connectivity, and resolve an inter-VLAN connectivity issue
+caused by missing default gateways.
+
 ## Current Learning Objectives
 
 - Security information and event management (SIEM)
@@ -45,9 +49,21 @@ and continuous professional development.
 - Python and PowerShell automation
 - IT governance and project management
 
-## Professional Development
+## Certifications
 
+- CompTIA A+
+- CompTIA Network+
+- CompTIA Security+
 - CompTIA Project+
+- CompTIA IT Operations Specialist (CIOS)
+- AWS Certified Cloud Practitioner
+- ITIL 4 Foundation
+- LPI Linux Essentials
+
+## Education & Professional Development
+
+- Master of Science in Information Technology — Western Governors University (In Progress)
+- Bachelor of Science in Information Technology — Western Governors University (Completed)
 - Information Technology Management and Leadership
 - Continuous technical education and hands-on laboratory training
 
